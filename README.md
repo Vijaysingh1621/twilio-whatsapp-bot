@@ -19,10 +19,10 @@ _Fighting misinformation, one message at a time._
 ## 📋 Table of Contents
 
 - [Overview](#-overview)
+- [Usage Examples](#-usage-examples)
 - [System Architecture](#-system-architecture)
 - [Features](#-features)
 - [Tech Stack](#-tech-stack)
-- [Usage Examples](#-usage-examples)
 - [Setup & Installation](#-setup--installation)
 - [API Endpoints](#-api-endpoints)
 - [How It Works](#-how-it-works)
@@ -37,6 +37,69 @@ _Fighting misinformation, one message at a time._
 ## 🌟 Overview
 
 The **AI Fact-Checker WhatsApp Bot** is a comprehensive misinformation detection system that leverages multiple AI services and APIs to verify content from various sources. The bot seamlessly integrates with WhatsApp through Twilio's Business API, providing real-time fact-checking capabilities for text, audio, images, and URLs.
+
+
+## 🖼️ Usage Examples
+
+### Instagram Post Analysis
+
+![Instagram Analysis](./public/instagram.png)
+
+**How it works**:
+
+1. User sends Instagram URL
+2. Custom API extracts post content using Supadata
+3. Gemini API formats the content
+4. Perplexity AI fact-checks the claims
+5. Result sent back to user
+
+### Lottery Scam Verification
+
+![Lottery Scam](./public/lottery.png)
+
+**Detection features**:
+
+- URL reputation check
+- Domain age analysis
+- Scam pattern recognition
+- Warning indicators
+
+### Image Text Analysis (OCR)
+
+![OCR Analysis](./public/ocr.png)
+
+**Process**:
+
+1. User uploads image with text
+2. Google Vision API extracts text
+3. Extracted text sent to Perplexity AI
+4. Fake news analysis performed
+5. Verification result returned
+
+---
+
+## 📱 How to Connect to WhatsApp
+
+### Quick Start (3 Easy Steps)
+
+#### Step 1: Add Bot Number
+
+Add this WhatsApp number: **+1 (415) 523-8886**
+
+#### Step 2: Join the Service
+
+Send this activation code: **`join basket-subject`**
+
+#### Step 3: Start Using!
+
+Once connected, you can send:
+
+- 📝 Text messages for fact-checking
+- 🎤 Voice messages for audio analysis
+- 📷 Images with text for OCR analysis
+- 🔗 URLs (Instagram, YouTube, websites)
+
+---
 
 ### Key Highlights
 
@@ -294,67 +357,6 @@ The bot uses a **custom API service deployed on Render** specifically designed f
 
 ---
 
-## 🖼️ Usage Examples
-
-### Instagram Post Analysis
-
-![Instagram Analysis](./public/instagram.png)
-
-**How it works**:
-
-1. User sends Instagram URL
-2. Custom API extracts post content using Supadata
-3. Gemini API formats the content
-4. Perplexity AI fact-checks the claims
-5. Result sent back to user
-
-### Lottery Scam Verification
-
-![Lottery Scam](./public/lottery.png)
-
-**Detection features**:
-
-- URL reputation check
-- Domain age analysis
-- Scam pattern recognition
-- Warning indicators
-
-### Image Text Analysis (OCR)
-
-![OCR Analysis](./public/ocr.png)
-
-**Process**:
-
-1. User uploads image with text
-2. Google Vision API extracts text
-3. Extracted text sent to Perplexity AI
-4. Fake news analysis performed
-5. Verification result returned
-
----
-
-## 📱 How to Connect to WhatsApp
-
-### Quick Start (3 Easy Steps)
-
-#### Step 1: Add Bot Number
-
-Add this WhatsApp number: **+1 (415) 523-8886**
-
-#### Step 2: Join the Service
-
-Send this activation code: **`join basket-subject`**
-
-#### Step 3: Start Using!
-
-Once connected, you can send:
-
-- 📝 Text messages for fact-checking
-- 🎤 Voice messages for audio analysis
-- 📷 Images with text for OCR analysis
-- 🔗 URLs (Instagram, YouTube, websites)
-
----
 
 ## 🛠️ Setup & Installation
 
