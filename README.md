@@ -8,7 +8,7 @@
 
 **An intelligent WhatsApp bot that fact-checks messages, URLs, images, and audio using advanced AI technologies.**
 
-*Fighting misinformation, one message at a time.*
+_Fighting misinformation, one message at a time._
 
 [Features](#-features) • [Architecture](#-architecture) • [Setup](#-setup--installation) • [Usage](#-usage-examples) • [Contact](#-contact)
 
@@ -157,7 +157,7 @@ The **AI Fact-Checker WhatsApp Bot** is a comprehensive misinformation detection
     └──────────────────────────────────────────────────────┘
 
                     DATA FLOW SUMMARY
-    
+
     User Message → Twilio → Processing Layer → APIs/Services
          ↓
     Google Cloud (Audio/Image) + Custom Scraper API (URLs)
@@ -174,11 +174,13 @@ The **AI Fact-Checker WhatsApp Bot** is a comprehensive misinformation detection
 ### Core Capabilities
 
 #### 1. 📝 Text Message Fact-Checking
+
 - Direct AI analysis of text claims
 - Source citation and verification
 - Multi-language input support
 
 #### 2. 🎤 Audio Message Processing
+
 - **Google Cloud Speech-to-Text Integration**
 - Transcription of voice messages
 - Support for 50+ languages including:
@@ -191,6 +193,7 @@ The **AI Fact-Checker WhatsApp Bot** is a comprehensive misinformation detection
 - Audio format support: OGG, MP3, WAV
 
 #### 3. 📷 Image Analysis & OCR
+
 - **Google Cloud Vision API**
 - Text extraction from images
 - Fake news detection in screenshots
@@ -201,12 +204,15 @@ The **AI Fact-Checker WhatsApp Bot** is a comprehensive misinformation detection
 #### 4. 🔗 URL Content Extraction
 
 ##### Instagram & YouTube Integration
+
 The bot uses a **custom API service deployed on Render** specifically designed for social media content extraction:
 
 **API Endpoint**: `https://fact-check-service-api.onrender.com`
 
 **Features**:
+
 - **Multiple Scraper Backends**:
+
   - **Supadata API**: Primary scraper for Instagram posts/reels and YouTube videos
   - **Scraper API**: Fallback service for reliable content extraction
   - Custom parsers for different content types
@@ -218,6 +224,7 @@ The bot uses a **custom API service deployed on Render** specifically designed f
   - Intelligent content summarization
 
 **Supported Platforms**:
+
 - ✅ Instagram (Posts, Reels, Stories)
 - ✅ YouTube (Videos, transcripts, captions)
 - ✅ General web URLs
@@ -225,6 +232,7 @@ The bot uses a **custom API service deployed on Render** specifically designed f
 - ✅ Blog posts
 
 #### 5. 🛡️ Scam Detection
+
 - URL reputation analysis
 - Phishing link identification
 - Lottery and financial scam detection
@@ -235,6 +243,7 @@ The bot uses a **custom API service deployed on Render** specifically designed f
 ## 🏗️ Tech Stack
 
 ### Backend Framework
+
 - **Node.js** (v14+) - Runtime environment
 - **Express.js** (v5.1.0) - Web framework
 - **JavaScript (ES6+)** - Modern JavaScript with module support
@@ -242,13 +251,16 @@ The bot uses a **custom API service deployed on Render** specifically designed f
 ### AI & Machine Learning Services
 
 #### Perplexity AI (Sonar Model)
+
 - Advanced fact-checking engine
 - Real-time information retrieval
 - Source-backed verification
 - Multi-domain knowledge base
 
 #### Google Cloud Platform
+
 1. **Speech-to-Text API**
+
    - Audio transcription
    - 50+ language support
    - High accuracy speech recognition
@@ -259,6 +271,7 @@ The bot uses a **custom API service deployed on Render** specifically designed f
    - Multi-language text extraction
 
 #### Custom Scraper API (Render Deployment)
+
 - **Supadata API**: Instagram and YouTube content scraping
 - **Scraper API**: General web scraping with proxy rotation
 - **Gemini API**: Content formatting and enhancement
@@ -266,12 +279,14 @@ The bot uses a **custom API service deployed on Render** specifically designed f
 - RESTful API interface
 
 ### Communication & Integration
+
 - **Twilio WhatsApp Business API** (v5.8.0)
   - Message sending/receiving
   - Media file handling
   - Webhook integration
 
 ### Utilities & Libraries
+
 - **Axios** (v1.11.0) - HTTP client
 - **Body-Parser** (v2.2.0) - Request parsing
 - **dotenv** (v17.2.1) - Environment configuration
@@ -282,9 +297,11 @@ The bot uses a **custom API service deployed on Render** specifically designed f
 ## 🖼️ Usage Examples
 
 ### Instagram Post Analysis
+
 ![Instagram Analysis](./public/instagram.png)
 
 **How it works**:
+
 1. User sends Instagram URL
 2. Custom API extracts post content using Supadata
 3. Gemini API formats the content
@@ -292,18 +309,22 @@ The bot uses a **custom API service deployed on Render** specifically designed f
 5. Result sent back to user
 
 ### Lottery Scam Verification
+
 ![Lottery Scam](./public/lottery.png)
 
 **Detection features**:
+
 - URL reputation check
 - Domain age analysis
 - Scam pattern recognition
 - Warning indicators
 
 ### Image Text Analysis (OCR)
+
 ![OCR Analysis](./public/ocr.png)
 
 **Process**:
+
 1. User uploads image with text
 2. Google Vision API extracts text
 3. Extracted text sent to Perplexity AI
@@ -317,13 +338,17 @@ The bot uses a **custom API service deployed on Render** specifically designed f
 ### Quick Start (3 Easy Steps)
 
 #### Step 1: Add Bot Number
+
 Add this WhatsApp number: **+1 (415) 523-8886**
 
 #### Step 2: Join the Service
+
 Send this activation code: **`join basket-subject`**
 
 #### Step 3: Start Using!
+
 Once connected, you can send:
+
 - 📝 Text messages for fact-checking
 - 🎤 Voice messages for audio analysis
 - 📷 Images with text for OCR analysis
@@ -336,17 +361,20 @@ Once connected, you can send:
 ### Prerequisites
 
 1. **Node.js** (v14 or higher)
+
    ```bash
    node --version  # Check your version
    ```
 
 2. **Google Cloud Platform Account**
+
    - Enable Speech-to-Text API
    - Enable Vision API
    - Create service account with API access
    - Download JSON credentials
 
 3. **Twilio Account**
+
    - Sign up at [Twilio](https://www.twilio.com)
    - Get WhatsApp sandbox or approved number
    - Note your Account SID and Auth Token
@@ -358,12 +386,14 @@ Once connected, you can send:
 ### Installation Steps
 
 #### 1. Clone the Repository
+
 ```bash
 git clone https://github.com/yourusername/fact-check-bot.git
 cd fact-check-bot
 ```
 
 #### 2. Install Dependencies
+
 ```bash
 npm install
 ```
@@ -371,6 +401,7 @@ npm install
 #### 3. Set Up Google Cloud Credentials
 
 **Option A: Using Environment Variable (Recommended)**
+
 ```bash
 # Linux/Mac
 export GOOGLE_APPLICATION_CREDENTIALS="/path/to/your/service-account-key.json"
@@ -384,6 +415,7 @@ set GOOGLE_APPLICATION_CREDENTIALS=C:\path\to\your\service-account-key.json
 
 **Option B: Using .env File**
 Add to your `.env`:
+
 ```env
 GOOGLE_PROJECT_ID=your-project-id
 ```
@@ -414,11 +446,13 @@ PUBLIC_URL=https://your-domain.com
 #### 5. Start the Server
 
 **Development Mode**:
+
 ```bash
 npm start
 ```
 
 **With Logging**:
+
 ```bash
 npm start | tee server.log
 ```
@@ -435,12 +469,15 @@ npm start | tee server.log
 ## 🔧 API Endpoints
 
 ### Main Webhook
+
 ```
 POST /whatsapp
 ```
+
 **Purpose**: Main endpoint for receiving WhatsApp messages from Twilio
 
 **Request Body** (from Twilio):
+
 - `From`: Sender's WhatsApp number
 - `Body`: Message text
 - `MediaUrl0`: URL of attached media (if any)
@@ -453,10 +490,13 @@ POST /whatsapp
 ### Test Endpoints
 
 #### Health Check
+
 ```
 GET /test
 ```
+
 **Response**:
+
 ```json
 {
   "status": "Server is working!",
@@ -465,16 +505,20 @@ GET /test
 ```
 
 #### Test Webhook
+
 ```
 POST /test-webhook
 ```
+
 **Purpose**: Test Twilio webhook integration
 **Response**: Test TwiML message
 
 #### Simple Test
+
 ```
 POST /test-simple
 ```
+
 **Purpose**: Simple message test
 **Response**: Basic TwiML response
 
@@ -485,6 +529,7 @@ POST /test-simple
 ### Processing Pipeline
 
 #### 1. **Message Reception**
+
 ```javascript
 app.post("/whatsapp", async (req, res) => {
   // Receive message from Twilio
@@ -493,6 +538,7 @@ app.post("/whatsapp", async (req, res) => {
 ```
 
 #### 2. **Content Type Detection**
+
 - Check for media attachments (audio/image)
 - Check for URLs in text
 - Process plain text messages
@@ -500,6 +546,7 @@ app.post("/whatsapp", async (req, res) => {
 #### 3. **Content Extraction**
 
 **For Audio Messages**:
+
 ```javascript
 // Download audio from Twilio
 const audioBuffer = await downloadMedia(MediaUrl0);
@@ -509,6 +556,7 @@ const transcript = await transcribeAudio(audioBuffer, MediaContentType0);
 ```
 
 **For Images**:
+
 ```javascript
 // Download image
 const imageBuffer = await downloadMedia(MediaUrl0);
@@ -518,6 +566,7 @@ const extractedText = await extractTextFromImage(imageBuffer);
 ```
 
 **For URLs**:
+
 ```javascript
 // Extract URL from message
 const url = extractURL(Body);
@@ -527,6 +576,7 @@ const content = await getTranscriptFromAPI(url);
 ```
 
 #### 4. **AI Fact-Checking**
+
 ```javascript
 // Send to Perplexity AI
 const analysis = await openai.chat.completions.create({
@@ -534,17 +584,18 @@ const analysis = await openai.chat.completions.create({
   messages: [
     {
       role: "system",
-      content: "You are a fact-checker..."
+      content: "You are a fact-checker...",
     },
     {
       role: "user",
-      content: contentToCheck
-    }
-  ]
+      content: contentToCheck,
+    },
+  ],
 });
 ```
 
 #### 5. **Response Formatting**
+
 - Limit to 1500 characters for WhatsApp
 - Add status indicators (✅❌⚠️)
 - Include sources and confidence level
@@ -555,18 +606,22 @@ const analysis = await openai.chat.completions.create({
 ## 📊 Supported Input Types
 
 ### 1. Text Messages
+
 **Input**: Plain text message
 **Example**: "Is the earth flat?"
 **Output**: Fact-check with sources
 
 ### 2. Audio Messages (Voice Notes)
+
 **Supported Formats**:
+
 - OGG (WhatsApp default)
 - MP3
 - WAV
 - FLAC
 
 **Supported Languages**:
+
 - Hindi (hi-IN)
 - English (en-US, en-GB)
 - Spanish (es-ES, es-MX)
@@ -575,31 +630,38 @@ const analysis = await openai.chat.completions.create({
 - And 40+ more...
 
 ### 3. Images
+
 **Supported Formats**:
+
 - JPEG/JPG
 - PNG
 - WEBP
 - BMP
 
 **Use Cases**:
+
 - Screenshots of social media posts
 - News article images
 - Memes with text
 - Infographics
 
 ### 4. URLs
+
 **Supported Platforms**:
 
 #### Instagram
+
 - Posts: `https://www.instagram.com/p/[post-id]/`
 - Reels: `https://www.instagram.com/reel/[reel-id]/`
 - Stories: `https://www.instagram.com/stories/[username]/`
 
 #### YouTube
+
 - Videos: `https://www.youtube.com/watch?v=[video-id]`
 - Shorts: `https://www.youtube.com/shorts/[short-id]`
 
 #### General Web
+
 - News articles
 - Blog posts
 - Any webpage with content
@@ -609,24 +671,28 @@ const analysis = await openai.chat.completions.create({
 ## 🔒 Security Features
 
 ### Input Validation
+
 - URL sanitization
 - File type verification
 - Size limit enforcement
 - Malicious content filtering
 
 ### API Security
+
 - Authentication for all external API calls
 - Rate limiting to prevent abuse
 - Request timeout handling
 - Error logging without exposing sensitive data
 
 ### Privacy Protection
+
 - No storage of user messages
 - Real-time processing only
 - No conversation history retained
 - Secure credential management
 
 ### Error Handling
+
 ```javascript
 try {
   // Process message
@@ -644,22 +710,27 @@ try {
 ### Local Development with ngrok
 
 #### 1. Install ngrok
+
 ```bash
 npm install -g ngrok
 ```
 
 #### 2. Start Your Server
+
 ```bash
 npm start
 ```
 
 #### 3. Expose Local Server
+
 ```bash
 ngrok http 3000
 ```
 
 #### 4. Configure Twilio
+
 Use the ngrok HTTPS URL in your Twilio webhook:
+
 ```
 https://abc123.ngrok.io/whatsapp
 ```
@@ -669,6 +740,7 @@ https://abc123.ngrok.io/whatsapp
 ### Production Deployment Options
 
 #### Option 1: Render (Recommended)
+
 ```bash
 # Connect your GitHub repo to Render
 # Set environment variables in Render dashboard
@@ -676,11 +748,13 @@ https://abc123.ngrok.io/whatsapp
 ```
 
 **Render Configuration**:
+
 - Build Command: `npm install`
 - Start Command: `npm start`
 - Add all environment variables from .env
 
 #### Option 2: Heroku
+
 ```bash
 # Install Heroku CLI
 heroku login
@@ -699,6 +773,7 @@ git push heroku main
 ```
 
 #### Option 3: Google Cloud Run (with Docker)
+
 ```dockerfile
 # Use provided Dockerfile
 docker build -t fact-checker .
@@ -706,6 +781,7 @@ docker run -p 3000:3000 fact-checker
 ```
 
 Deploy to Cloud Run:
+
 ```bash
 gcloud run deploy fact-checker \
   --source . \
@@ -715,11 +791,13 @@ gcloud run deploy fact-checker \
 ```
 
 #### Option 4: Railway
+
 1. Connect GitHub repository
 2. Add environment variables
 3. Deploy automatically
 
 #### Option 5: AWS EC2
+
 ```bash
 # SSH into EC2 instance
 ssh -i your-key.pem ubuntu@your-ip
@@ -745,6 +823,7 @@ pm2 save
 ## 📈 Monitoring & Logging
 
 ### Console Logging
+
 The bot provides comprehensive logging:
 
 ```
@@ -757,6 +836,7 @@ The bot provides comprehensive logging:
 ```
 
 ### Key Log Messages
+
 ```javascript
 console.log("Starting fact-check bot...");
 console.log("OpenAI client initialized");
@@ -766,6 +846,7 @@ console.log("✅ API Response - Transcript:", transcript);
 ```
 
 ### Performance Metrics
+
 - Track response times
 - Monitor API usage
 - Log error rates
@@ -780,31 +861,37 @@ We welcome contributions! Here's how you can help:
 ### Contribution Guidelines
 
 1. **Fork the Repository**
+
    ```bash
    git clone https://github.com/yourusername/fact-check-bot.git
    ```
 
 2. **Create a Feature Branch**
+
    ```bash
    git checkout -b feature/your-feature-name
    ```
 
 3. **Make Your Changes**
+
    - Write clean, documented code
    - Follow existing code style
    - Add comments where necessary
 
 4. **Test Your Changes**
+
    - Test all affected functionality
    - Ensure no breaking changes
 
 5. **Commit Your Changes**
+
    ```bash
    git add .
    git commit -m "Add: Description of your changes"
    ```
 
 6. **Push to Your Fork**
+
    ```bash
    git push origin feature/your-feature-name
    ```
@@ -815,6 +902,7 @@ We welcome contributions! Here's how you can help:
    - Wait for review
 
 ### Areas for Contribution
+
 - 🐛 Bug fixes
 - ✨ New features
 - 📝 Documentation improvements
@@ -827,6 +915,7 @@ We welcome contributions! Here's how you can help:
 ## 🔄 Changelog
 
 ### Version 2.0.0 (Current)
+
 - ✅ Custom scraper API integration
 - ✅ Gemini API for content formatting
 - ✅ Multi-scraper support (Supadata, Scraper API)
@@ -835,6 +924,7 @@ We welcome contributions! Here's how you can help:
 - ✅ Better response formatting
 
 ### Version 1.0.0
+
 - Initial release
 - Basic fact-checking functionality
 - Twilio WhatsApp integration
@@ -869,17 +959,21 @@ OR IN CONNECTION WITH THE USE OR PERFORMANCE OF THIS SOFTWARE.
 ## 🆘 Support & Resources
 
 ### Documentation
+
 - 📖 [Complete API Documentation](https://github.com/yourusername/fact-check-bot/wiki)
 - 🎥 [Video Tutorials](https://youtube.com/playlist)
 - 💡 [FAQ](https://github.com/yourusername/fact-check-bot/wiki/FAQ)
 
 ### Community
+
 - 💬 [Discord Server](https://discord.gg/your-invite)
 - 🐦 [Twitter](https://twitter.com/yourhandle)
 - 📧 [Mailing List](https://groups.google.com/yourgroup)
 
 ### Issue Reporting
+
 Found a bug? Have a feature request?
+
 - 🐛 [Report Bug](https://github.com/yourusername/fact-check-bot/issues/new?template=bug_report.md)
 - 💡 [Request Feature](https://github.com/yourusername/fact-check-bot/issues/new?template=feature_request.md)
 
@@ -890,20 +984,24 @@ Found a bug? Have a feature request?
 This project wouldn't be possible without these amazing services and technologies:
 
 ### Core Services
+
 - **[Google Cloud Platform](https://cloud.google.com)** - Speech-to-Text & Vision APIs
 - **[Perplexity AI](https://www.perplexity.ai)** - Advanced fact-checking engine
 - **[Twilio](https://www.twilio.com)** - WhatsApp Business API integration
 
 ### Scraping & Data Services
+
 - **[Supadata API](https://supadata.ai)** - Instagram & YouTube content extraction
 - **[Scraper API](https://www.scraperapi.com)** - Reliable web scraping infrastructure
 - **[Google Gemini API](https://ai.google.dev)** - Content formatting and enhancement
 
 ### Deployment & Infrastructure
+
 - **[Render](https://render.com)** - Hosting for scraper API service
 - **[ngrok](https://ngrok.com)** - Local development tunneling
 
 ### Open Source Libraries
+
 - **[Node.js](https://nodejs.org)** - JavaScript runtime
 - **[Express.js](https://expressjs.com)** - Web framework
 - **[Axios](https://axios-http.com)** - HTTP client
@@ -913,6 +1011,7 @@ This project wouldn't be possible without these amazing services and technologie
 ## 📞 Contact
 
 ### Author
+
 **Vijay Singh**
 
 - 📧 Email: [itisvijaysingh@gmail.com](mailto:itisvijaysingh@gmail.com)
@@ -921,6 +1020,7 @@ This project wouldn't be possible without these amazing services and technologie
 - 🐦 Twitter: [@yourhandle](https://twitter.com/yourhandle)
 
 ### Project Links
+
 - 🏠 Homepage: [https://github.com/yourusername/fact-check-bot](https://github.com/yourusername/fact-check-bot)
 - 📖 Documentation: [Wiki](https://github.com/yourusername/fact-check-bot/wiki)
 - 🐛 Issues: [Issue Tracker](https://github.com/yourusername/fact-check-bot/issues)
@@ -950,7 +1050,7 @@ If you find this project useful, please consider giving it a ⭐️ on GitHub!
 
 **Made with ❤️ by [Vijay Singh](https://github.com/yourusername)**
 
-*Fighting misinformation, one message at a time.*
+_Fighting misinformation, one message at a time._
 
 [⬆ Back to Top](#️-ai-fact-checker-whatsapp-bot)
 
